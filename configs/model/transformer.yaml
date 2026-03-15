@@ -1,0 +1,9 @@
+# @package _global_.model
+name: transformer
+pretrained_model_name: ai-forever/rugpt3-medium
+max_length: 512
+num_labels: null          # resolved dynamically from category taxonomy
+hidden_dropout_prob: 0.1
+classifier_dropout: 0.1
+use_crf: false            # set true to enable CRF head
+device: cuda              # cuda | cpu | mps

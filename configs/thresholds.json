@@ -1,0 +1,8 @@
+{
+  "thresholds": {
+    "API ключи": 0.95
+  },
+  "_meta": {
+    "test": true
+  }
+}

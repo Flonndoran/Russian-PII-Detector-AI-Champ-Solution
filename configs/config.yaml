@@ -1,0 +1,32 @@
+defaults:
+  - model: transformer
+  - training: default
+  - proxy: default
+  - _self_
+
+project:
+  name: pdn-masker
+  version: "0.1.0"
+  seed: 42
+  log_level: INFO
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  data_splits: data/splits
+  models: models
+  logs: logs
+  cache: .cache
+
+mask:
+  placeholder_template: "[{category}_{index}]"
+  # If true, same surface form in one session gets the same placeholder
+  deterministic_per_session: true
+  # Categories to always mask (regardless of confidence threshold)
+  always_mask:
+    - PASSPORT
+    - SNILS
+    - INN
+    - CREDIT_CARD
+    - BANK_ACCOUNT
+  confidence_threshold: 0.80
